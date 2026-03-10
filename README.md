@@ -6,3 +6,4 @@ lexer (tokenising) -> parsing (grammar + AST) -> static analysis (a + b identifi
 # TREE WALK INTERPRETER
 
 - 
+# learning...
