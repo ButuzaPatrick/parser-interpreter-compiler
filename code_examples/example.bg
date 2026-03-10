@@ -1,0 +1,68 @@
+// ── Type declarations ──────────────────────────────────────────────
+struct Point {
+    int x;
+    int y;
+}
+
+struct Rectangle {
+    Point origin;
+    int   width;
+    int   height;
+}
+
+// ── Function declarations ──────────────────────────────────────────
+fn int add(int a, int b) {
+    return a + b;
+}
+
+fn bool isPositive(int n) {
+    return n > 0;
+}
+
+fn Point makePoint(int x, int y) {
+    Point p;
+    p.x = x;
+    p.y = y;
+    return p;
+}
+
+fn int area(Rectangle r) {
+    return r.width * r.height;
+}
+
+// ── Entry point ────────────────────────────────────────────────────
+fn int main() {
+    // Variable declarations with explicit types
+    int x = 10;
+    int y = 20;
+    bool flag = true;
+
+    // Arithmetic & assignment
+    int sum = add(x, y);
+    int product = x * y;
+
+    // If / else
+    if (flag) {
+        sum = sum + 1;
+    } else {
+        sum = sum - 1;
+    }
+
+    // While loop
+    int i = 0;
+    while (i < 10) {
+        i = i + 1;
+    }
+
+    // Struct instantiation & field access
+    Point p = makePoint(3, 4);
+    int px = p.x;
+
+    Rectangle rect;
+    rect.origin = p;
+    rect.width  = 100;
+    rect.height = 50;
+    int a = area(rect);
+
+    return 0;
+}
